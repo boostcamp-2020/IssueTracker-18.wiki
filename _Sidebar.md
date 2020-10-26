@@ -9,3 +9,4 @@
   + [백로그](https://docs.google.com/spreadsheets/d/1ZKoDOI1vLNiIdl8Q41IfCOOv_XcJLkwrgod0vjgg8Kw/edit#gid=0)
 
 + 데일리 회고
+  + [1주차 월요일](https://github.com/boostcamp-2020/IssueTracker-18/wiki/1%EC%A3%BC%EC%B0%A8-%EC%9B%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
