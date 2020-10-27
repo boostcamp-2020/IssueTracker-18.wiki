@@ -8,7 +8,7 @@
 
 📄 **Plan**
   + [백로그](https://docs.google.com/spreadsheets/d/1ZKoDOI1vLNiIdl8Q41IfCOOv_XcJLkwrgod0vjgg8Kw/edit#gid=0)
-  + [도전과제](https://github.com/boostcamp-2020/IssueTracker-18/wiki/%EB%8F%84%EC%A0%84%EA%B3%BC%EC%A0%9C)
+  + [도전과제](https://github.com/boostcamp-2020/IssueTracker-18/wiki/%EB%8F%84%EC%A0%84-%EA%B3%BC%EC%A0%9C)
 
 ✍️ **기타**
 <details>
