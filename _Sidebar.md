@@ -5,8 +5,12 @@
    + [컨벤션 및 브랜치 전략](https://github.com/boostcamp-2020/IssueTracker-18/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%B0%8F-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 
 + Plan
-
   + [백로그](https://docs.google.com/spreadsheets/d/1ZKoDOI1vLNiIdl8Q41IfCOOv_XcJLkwrgod0vjgg8Kw/edit#gid=0)
 
-+ 데일리 회고
-  + [1주차 월요일](https://github.com/boostcamp-2020/IssueTracker-18/wiki/1%EC%A3%BC%EC%B0%A8-%EC%9B%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
+
+<details>
+<summary>데일리 회고</summary>
+<div markdown="1">       
+* [1주차 월요일](https://github.com/boostcamp-2020/IssueTracker-18/wiki/1%EC%A3%BC%EC%B0%A8-%EC%9B%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
+</div>
+</details>
