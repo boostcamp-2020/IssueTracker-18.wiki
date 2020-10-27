@@ -14,6 +14,7 @@
 * [브랜치 전략](https://github.com/boostcamp-2020/IssueTracker-18/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 
 ## 📄 Plan
+* [도전과제](https://github.com/boostcamp-2020/IssueTracker-18/wiki/%EB%8F%84%EC%A0%84-%EA%B3%BC%EC%A0%9C)
 * [백로그](https://docs.google.com/spreadsheets/d/1ZKoDOI1vLNiIdl8Q41IfCOOv_XcJLkwrgod0vjgg8Kw/edit#gid=0)
 
 ## ✍️ 회고
