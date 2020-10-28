@@ -11,6 +11,17 @@
   + [도전 과제](https://github.com/boostcamp-2020/IssueTracker-18/wiki/%EB%8F%84%EC%A0%84-%EA%B3%BC%EC%A0%9C)
 
 ✍️ **기타**
+
+<details>
+<summary>데일리 스크럼</summary>
+<div markdown="1">
+
+* [화요일]()
+* [수요일](https://github.com/boostcamp-2020/IssueTracker-18/wiki/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+</div>
+</details>
+
 <details>
 <summary>데일리 회고</summary>
 <div markdown="1">
@@ -22,12 +33,4 @@
 </div>
 </details>
 
-<details>
-<summary>데일리 스크럼</summary>
-<div markdown="1">
 
-* [화요일]()
-* [수요일](https://github.com/boostcamp-2020/IssueTracker-18/wiki/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-
-</div>
-</details>
