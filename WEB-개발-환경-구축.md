@@ -1,6 +1,6 @@
 ## 개요
 - 프론트 서버, api 서버, DB 서버 => 3개 서버 운용
-- [JS 컨벤션 설정]()
+- [JS 컨벤션 설정](https://github.com/boostcamp-2020/IssueTracker-18/wiki/WEB-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 프론트
 - 백엔드 서버와 분리
