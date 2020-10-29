@@ -21,5 +21,6 @@
 * [개발 환경](https://github.com/boostcamp-2020/IssueTracker-18/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD)
 
 ## ✍️ History
+* [회의록](https://github.com/boostcamp-2020/IssueTracker-18/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 * [데일리 스크럼](https://github.com/boostcamp-2020/IssueTracker-18/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 * [데일리 회고](https://github.com/boostcamp-2020/IssueTracker-18/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
