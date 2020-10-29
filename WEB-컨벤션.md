@@ -1,1 +1,1 @@
-hihi
+[ESLINT + PRETTIER](https://github.com/boostcamp-2020/IssueTracker-18/wiki/ESLINT---PRETTIER)
