@@ -16,6 +16,15 @@
 ✍️ **History**
 
 <details>
+<summary>회의록</summary>
+<div markdown="1">
+
+* [2020.10.29](https://github.com/boostcamp-2020/IssueTracker-18/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+</div>
+</details>
+
+<details>
 <summary>데일리 스크럼</summary>
 <div markdown="1">
 
