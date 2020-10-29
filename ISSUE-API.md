@@ -1,25 +1,30 @@
-# API 개요
+# Issue API 개요
 
 |METHOD|URL|DESCRIPITION||
 |:---:|:---:|:---:|:---:|
-|GET|/api/issue/list|issue list를 가져오기|issue list api|
-|POST|/api/issue/create|issue를 생성|issue create api|
+|GET|/api/issue|issue list를 가져오기|issue list api|
+|POST|/api/issue|issue를 생성|issue create api|
 
-# issue list API
+# Issue list API
 
 ## request
 
 ### URL
 
 ```jsx
-GET /api/issue/list
+GET /api/issue
 ```
 
 ### Parameter
 
 |NAME|TYPE|DESCRIPITION|REQUIRED|
 |:---:|:---:|:---:|:---:|
-|status|String|issue filter|O|
+|isOpen|Boolean|true or false|X|
+|author|String|"aaa@github.com"|X|
+|assignee|String|"aaa@github.com"|X|
+|comment|String|"aaa@github.com"|X|
+|label|String|"label-name"|X|
+|milestone|String|"milestone-name"|X|
 
 ## response
 
@@ -40,7 +45,7 @@ GET /api/issue/list
 ### URL
 
 ```jsx
-POST /api/issue/create
+POST /api/issue
 ```
 ### Body
 
