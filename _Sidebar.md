@@ -52,7 +52,7 @@
 🛠 **Bug Fix**
 
 <details>
-<summary>데일리 회고</summary>
+<summary>iOS</summary>
 <div markdown="1">
  
 * [iOS]()
