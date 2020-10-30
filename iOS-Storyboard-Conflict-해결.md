@@ -5,12 +5,10 @@ Navigation Controller에 Tabbar Controller 추가
 > 💬`Tmi`: xml 코드가 문법상 혹은 문맥상 오류가 있으면 storyboard를 인터페이스 빌더로 볼 수 조차 없는데 xml 코드 정리해서 storyboard가 보일 때 아주 짜릿하다
 
 <img width="419" alt="46983e724512350c4403a65c1b8d4bc2" src="https://user-images.githubusercontent.com/62557093/97660108-fb266e00-1ab3-11eb-85bf-e22244f1df10.png">
-<img width="1161" alt="스크린샷 2020-10-30 오후 1 17 31" src="https://user-images.githubusercontent.com/62557093/97660116-fcf03180-1ab3-11eb-8f4c-8515a760067a.png">
+
 <img width="604" alt="StoryboardAsSourceCode" src="https://user-images.githubusercontent.com/60538517/97659685-f1e8d180-1ab2-11eb-85ff-c30f105e22d6.png">
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a6318d38-061b-467b-a3cc-0bf6ccad0306/_2020-10-30__1.18.09.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a6318d38-061b-467b-a3cc-0bf6ccad0306/_2020-10-30__1.18.09.png)
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/42f17e86-9975-4883-92eb-728680fb82fb/_2020-10-30__1.17.31.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/42f17e86-9975-4883-92eb-728680fb82fb/_2020-10-30__1.17.31.png)
+<img width="1161" alt="스크린샷 2020-10-30 오후 1 17 31" src="https://user-images.githubusercontent.com/62557093/97660116-fcf03180-1ab3-11eb-8f4c-8515a760067a.png">
 
 코드를 제대로 합치고 인터페이스 빌더로 확인했을 때 분명 Tabbar와 Navigation Controller가 둘 다 있음에도 랜덤으로 하나의 컨트롤러만 보이는 문제가 발생하였다.
 
