@@ -49,4 +49,13 @@
 </div>
 </details>
 
+🛠 **Bug Fix**
+
+<details>
+<summary>데일리 회고</summary>
+<div markdown="1">
+ 
+* [iOS]()
+</div>
+</details>
 
