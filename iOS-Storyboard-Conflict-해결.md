@@ -16,7 +16,8 @@ Navigation Controller에 Tabbar Controller 추가
 
 *인터페이스 빌더 다룰 때에는 씬의 위치도 확인하길...*
 
-![https://user-images.githubusercontent.com/60538517/97659677-eb5a5a00-1ab2-11eb-8ac1-8916ec877b5b.gif](https://user-images.githubusercontent.com/60538517/97659677-eb5a5a00-1ab2-11eb-8ac1-8916ec877b5b.gif)
+<img width="604" alt="StoryboardAsSourceCode" src="https://user-images.githubusercontent.com/60538517/97659677-eb5a5a00-1ab2-11eb-8ac1-8916ec877b5b.gif">
+
 
 ### 최종 결합 시킨 코드
 
