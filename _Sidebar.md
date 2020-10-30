@@ -51,11 +51,5 @@
 
 🛠 **Bug Fix**
 
-<details>
-<summary>iOS</summary>
-<div markdown="1">
- 
 * [iOS]()
-</div>
-</details>
 
