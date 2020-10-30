@@ -2,6 +2,8 @@ Navigation Controller에 Tabbar Controller 추가
 
  `Navigation Controller`와 `Tabbar Controller` 를 서로 다른 사람이 각자의 `StoryBoard`로 작업하였다. 그 후 git에 `Tabbar Controller`를 작업한 부분이 먼저 `Merge`되고 `Navigation Controller`를 작업한 로컬에서 해당 브랜치를 `Pull`하는 과정에서 충돌이 발생하였다. 이를 해결하기 위하여 StoryBoard의 `Interface Builder`가 아닌 `XML 코드`를 수정하였다.
 
+> 💬`Tmi`: xml 코드가 문법상 혹은 문맥상 오류가 있으면 storyboard를 인터페이스 빌더로 볼 수 조차 없는데 xml 코드 정리해서 storyboard가 보일 때 아주 짜릿하다
+
 ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b37bb90e-220d-4635-9f57-c213953bcf8d/46983e724512350c4403a65c1b8d4bc2.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b37bb90e-220d-4635-9f57-c213953bcf8d/46983e724512350c4403a65c1b8d4bc2.png)
 
 <img width="604" alt="StoryboardAsSourceCode" src="https://user-images.githubusercontent.com/60538517/97659685-f1e8d180-1ab2-11eb-85ff-c30f105e22d6.png">
