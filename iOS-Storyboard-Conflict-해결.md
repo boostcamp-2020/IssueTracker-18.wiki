@@ -7,6 +7,7 @@ Navigation Controller에 Tabbar Controller 추가
 <img width="419" alt="46983e724512350c4403a65c1b8d4bc2" src="https://user-images.githubusercontent.com/62557093/97660108-fb266e00-1ab3-11eb-85bf-e22244f1df10.png">
 
 <img width="604" alt="StoryboardAsSourceCode" src="https://user-images.githubusercontent.com/60538517/97659685-f1e8d180-1ab2-11eb-85ff-c30f105e22d6.png">
+<img width="1389" alt="_2020-10-30__1 18 09" src="https://user-images.githubusercontent.com/62557093/97660955-5e190480-1ab6-11eb-8fb3-32cedbb83c27.png">
 
 <img width="1161" alt="스크린샷 2020-10-30 오후 1 17 31" src="https://user-images.githubusercontent.com/62557093/97660116-fcf03180-1ab3-11eb-8f4c-8515a760067a.png">
 
