@@ -20,7 +20,6 @@
 <div markdown="1">
 
 * [2020.10.29](https://github.com/boostcamp-2020/IssueTracker-18/wiki/2020.10.29-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-* [2020.11.02 오전 회의 (IOS, WEB)](https://github.com/boostcamp-2020/IssueTracker-18/wiki/2020-11-02-%EC%98%A4%EC%A0%84-%ED%9A%8C%EC%9D%98-(IOS,-WEB))
 
 </div>
 </details>
