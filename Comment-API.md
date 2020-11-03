@@ -131,12 +131,6 @@ PATCH /api/comment
 ```jsx
 DELETE /api/comment/:commentId
 ```
-### Parameter
-
-|NAME|TYPE|DESCRIPITION|REQUIRED|
-|:---:|:---:|:---:|:---:|
-|commentId|Int|commentID|O|
-
 ## response
 
 ```
