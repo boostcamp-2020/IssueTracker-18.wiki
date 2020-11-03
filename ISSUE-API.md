@@ -89,7 +89,7 @@ GET /api/issue
 ### URL
 
 ```jsx
-POST /api/Issue
+POST /api/issue
 ```
 ### Body
 
