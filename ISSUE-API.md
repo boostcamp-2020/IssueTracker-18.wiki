@@ -83,7 +83,7 @@ GET /api/issue
 > get fliter 추후 추가 필요!!! 
 
 # Issue create API
-> 이슈 생성 로직 추후 구현
+> 이슈 생성 로직 추후 구현 (이슈 생성시 마일스톤, 레이블 등 동시 생성 로직 필요)
 ## request
 
 ### URL
