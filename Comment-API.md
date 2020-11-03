@@ -16,13 +16,6 @@
 ```jsx
 GET /api/comment/:issueId
 ```
-
-### Parameter
-
-|NAME|TYPE|DESCRIPITION|REQUIRED|
-|:---:|:---:|:---:|:---:|
-|issueId|int|이슈ID|O|
-
 ## response
 ```
 [
@@ -74,6 +67,12 @@ POST /api/comment
 |issueId|Int|이슈 ID|O|
 
 이모지 추가해야 해용
+
+## request
+```
+{
+}
+```
 ## response
 
 ```
