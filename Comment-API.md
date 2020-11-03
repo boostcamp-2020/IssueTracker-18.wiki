@@ -68,9 +68,13 @@ POST /api/comment
 
 이모지 추가해야 해용
 
-## request
+### JSON example
 ```
 {
+    "isFirst": true,
+    "content": "create",
+    "createrId": 1,
+    "issueId": 1
 }
 ```
 ## response
@@ -104,6 +108,15 @@ PATCH /api/comment
 |content|String|comment 내용|O|
 
 이모지 추가해야 해용
+
+### JSON example
+```
+{
+    "commentId": 1,
+    "content": "content example"
+}
+```
+
 ## response
 
 ```
