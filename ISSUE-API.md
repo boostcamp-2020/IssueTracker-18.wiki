@@ -11,13 +11,13 @@
 |DELETE|/api/issue/label|이슈에있는 레이블 삭제하기|
 |DELETE|/api/issue/assignee|이슈에있는 어사인 삭제하기|
 
-# Issue list API
+# Issue GET API
 
 ## request
 
 ### URL
 
-```jsx
+```
 GET /api/issue
 ```
 ### Parameter
@@ -80,10 +80,8 @@ GET /api/issue
 ]
 ```
 
-> get fliter 추후 추가 필요!!! 
 
 # Issue create API
-> 이슈 생성 로직 추후 구현 (이슈 생성시 마일스톤, 레이블 등 동시 생성 로직 필요)
 ## request
 
 ### URL
@@ -95,32 +93,51 @@ POST /api/issue
 
 |NAME|TYPE|DESCRIPITION|REQUIRED|
 |:---:|:---:|:---:|:---:|
-|isFirst|Boolean|코멘트 status|O|
-|content|String|코멘트 내용|O|
+|title|String|이슈 제목|O|
+|firstComent|JSON|코멘트 정보|O|
 |createrId|Int|생성자 ID|O|
-|issueId|Int|이슈 ID|O|
+|labelIds|Array(Int)|할당된 레이블 정보|X|
+|assigneeIds|Array(Int)|담당자 정보|X|
+|milestoneId|Int|할당 마일스톤|X|
 
 
 ### JSON example
 ```
 {
-    "isFirst": true,
-    "content": "create",
-    "createrId": 1,
-    "issueId": 1
+    "title": "목요일의 테스트",
+    "firstComment":
+    {
+        "isFirst": true,
+        "content": "first comment"
+    },
+    "labelIds": [1, 2, 3],
+    "assigneeIds": [1, 2, 3],
+    "milestoneId": 1,
+    "createrId": 1
 }
 ```
 ## response
 
 ```
 {
-    "id": 6,
-    "isFirst": true,
-    "content": "create",
-    "createrId": 1,
-    "issueId": 1,
-    "updatedAt": "2020-11-03T06:51:41.207Z",
-    "createdAt": "2020-11-03T06:51:41.207Z"
+    {
+    "isOpen": true,
+    "id": 14,
+    "title": "목요일의 테스트",
+    "comments": [
+        {
+            "id": 13,
+            "isFirst": true,
+            "content": "first comment",
+            "issueId": 14,
+            "updatedAt": "2020-11-05T07:35:42.144Z",
+            "createdAt": "2020-11-05T07:35:42.144Z"
+        }
+    ],
+    "milestoneId": 1,
+    "updatedAt": "2020-11-05T07:35:42.128Z",
+    "createdAt": "2020-11-05T07:35:42.128Z"
+}
 }
 ```
 
