@@ -21,13 +21,5 @@
 
 🛠 **DevLog**
 * [Web](https://github.com/boostcamp-2020/IssueTracker-18/wiki/DevLog-Web)
-* 
+* [iOS](https://github.com/boostcamp-2020/IssueTracker-18/wiki/DevLog-iOS)
 
-<details>
-<summary>iOS</summary>
-<div markdown="1">
-
-* [StoryBoard 충돌](https://github.com/boostcamp-2020/IssueTracker-18/wiki/iOS-Storyboard-Conflict-%ED%95%B4%EA%B2%B0)
-
-</div>
-</details>
