@@ -7,4 +7,4 @@
 ### 피어세션
 
 ### 기술세미나
-- [](https://www.notion.so/3e04be702e6240f2b149a248cae21543)
+- [Compositional Layout List Cell 커스텀하기](https://www.notion.so/3e04be702e6240f2b149a248cae21543)
