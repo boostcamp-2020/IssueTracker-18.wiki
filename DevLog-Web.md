@@ -1,2 +1,3 @@
 [2020 11 06 피어세션](https://github.com/boostcamp-2020/IssueTracker-18/wiki/2020.11.06-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-(WEB))  
-[2020 11 06 기술세미나 발표자료 (Sequelize ORM : 순원)](https://github.com/boostcamp-2020/IssueTracker-18/wiki/2020-11-06-%EA%B8%B0%EC%88%A0%EC%84%B8%EB%AF%B8%EB%82%98-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C-(Sequelize-ORM-:-%EC%88%9C%EC%9B%90))
+[2020 11 06 기술세미나 발표자료 (Sequelize ORM : 순원)](https://github.com/boostcamp-2020/IssueTracker-18/wiki/2020-11-06-%EA%B8%B0%EC%88%A0%EC%84%B8%EB%AF%B8%EB%82%98-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C-(Sequelize-ORM-:-%EC%88%9C%EC%9B%90))  
+[2020 11 13 피어세션](https://github.com/boostcamp-2020/IssueTracker-18/wiki/2020-11-13-3%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
